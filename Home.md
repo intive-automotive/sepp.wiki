@@ -1,7 +1,7 @@
 Welcome to the SEPP wiki!
 
-SEPP overview
-Setup your own SEPP
-Architecture
-Example for a developing environment
+1. SEPP overview
+2. Setup your own SEPP
+3. Architecture
+4. Example for a developing environment
 
