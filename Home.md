@@ -1,7 +1,7 @@
 Welcome to the SEPP wiki!
 
-1. SEPP overview
-2. Setup your own SEPP
-3. Architecture
-4. Example for a development environment
+1. [SEPP overview](https://github.com/intence/sepp/wiki/SEPP-Overview)
+2. [Setup your own SEPP](https://github.com/intence/sepp/wiki/Setup-your-own-SEPP)
+3. [Architecture](https://github.com/intence/sepp/wiki/Architecture)
+4. [Example for a development environment](https://github.com/intence/sepp/wiki/Example-for-a-development-environment)
 
