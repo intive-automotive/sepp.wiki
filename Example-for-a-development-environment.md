@@ -30,5 +30,7 @@ https://www.putty.org/. As I don´t have a cross-compile setup nor a continuous 
 I use the good old PuTTY as an SSH client: https://www.putty.org/. Often I don´t want to start an VNC session. Just configure your IP from the jetson (has to be accessable from your local machine) and use your credentials from the jetson ubuntu.
 # How to videos
 ## get SEPP up running
+## how SEPP is seeing the world
 ## edit and compile a ROS node
 ## edit and upload an Arduino recipe
+## getting an overview what´s going on: rqt: messages, graphs, visualizations...
