@@ -1,7 +1,7 @@
 Example for a development environment
 
 # IDE: MS Code
-I youse Visual Studio Code for development in the moment https://code.visualstudio.com/. It´s an handy open source IDE with GIT integration and a strong plugin eco system. So I can use it to develop ROS nodes in C++ and python, as well as develop recipes for the arduinos and upload it out of the IDE. 
+I use Visual Studio Code for development in the moment https://code.visualstudio.com/. It´s an handy open source IDE with GIT integration and a strong plugin eco system. So I can use it to develop ROS nodes in C++ and python, as well as develop recipes for the arduinos and upload it out of the IDE. 
 ## Plugins
 I use following Plugins:
 * Arduino (Microsoft): you can verify and upload recipes and use serial monitor
