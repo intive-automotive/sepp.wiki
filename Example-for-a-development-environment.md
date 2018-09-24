@@ -34,3 +34,12 @@ I use the good old PuTTY as an SSH client: https://www.putty.org/. Often I don´
 ## edit and compile a ROS node
 ## edit and upload an Arduino recipe
 ## getting an overview what´s going on: rqt: messages, graphs, visualizations...
+As we use ROS as a basis for SEPP and also a distributed ROS setup (ROS is also running at client PC, but roscore is running at SEPP as a master), we can use the full power of [rqt](http://wiki.ros.org/rqt) to define GUIs to control and capture and replay SEPPs actions.
+
+Today it is used to (more will follow):
+* show all messages and payloads which are floating around the ROS nodes and between the Arduinos and the Jetson
+* visualize some signals as graphs
+* use the node overview to see if all nodes are up and running and communicating
+* use camera views to see what SEPP sees
+* use [RViz](http://wiki.ros.org/rviz) to see the world of SEPP
+* use image streams to see output of different steps of the image processing chain 
