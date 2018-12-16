@@ -4,3 +4,4 @@
 ## Lidar and 3D Camera in action
 [![sepp´s LiDAR and 3D camera in action](http://img.youtube.com/vi/Z5CdibWwj1I/0.jpg)](http://www.youtube.com/watch?v=Z5CdibWwj1I "sepp´s LiDAR and 3D camera in action")
 ## Visualization of pointcloud and laser range finding
+[![Visualization of pointcloud and laser range finding](http://img.youtube.com/vi/xJPT7bg3TUU/0.jpg)](http://www.youtube.com/watch?v=xJPT7bg3TUU "Visualization of pointcloud and laser range finding")
